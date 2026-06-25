@@ -1,0 +1,60 @@
+
+#Arthematic operator
+x=12
+y=25
+print(x+y)
+print(x-y)
+print(x*y)
+print(x/y)
+print(x%y)
+print(x//y)
+print(x**y)
+#Assignment operators
+x=20
+y=40
+x+=y
+print(x)
+x-=y
+print(x)
+x*=y
+print(x)
+x/=y
+print(x)
+x//=y
+print(x)
+x%=y
+print(x)
+x**=y
+print(x)
+
+#Relational operators
+#Example1
+a=58
+b=67
+c=67
+print(a<b)
+print(a>b)
+print(a<=b)
+print(a>=b)
+print(b==c)
+print(a!=b)
+#Example2
+a="kusuma"
+b="Raviteja"
+print(a<b)
+print(a>b)
+print(a<=b)
+print(a>=b)
+print(a==b)
+print(a!=b)
+
+#Logical operator
+x=7
+y=9
+z=10
+print((x<y) and (y<z) and (x<z))
+print((x>y) and (y>z) and (x>z))
+print((x<y) or (y<z) or (x<z))
+print((x>y) or (y>z) or (x>z))
+print(not (x<y))
+print(not (y>z))
